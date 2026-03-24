@@ -1,0 +1,15 @@
+{
+  "hash": "01d6b24c",
+  "configHash": "44987390",
+  "lockfileHash": "2c878f01",
+  "browserHash": "e7b9a318",
+  "optimized": {
+    "lucide": {
+      "src": "../../lucide/dist/esm/lucide.js",
+      "file": "lucide.js",
+      "fileHash": "04af0076",
+      "needsInterop": false
+    }
+  },
+  "chunks": {}
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>CBE Mobile Banking | Commercial Bank of Ethiopia</title>
+    <!-- Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- Splash Screen -->
+    <div id="splash" class="splash-screen">
+      <img src="/assets/logo.png" alt="CBE Logo" class="splash-logo">
+      <div class="splash-text">እንኳን ደህና መጡ!</div>
+      <div class="splash-sub">የኢትዮጵያ ንግድ ባንክ</div>
+    </div>
+
+    <div id="app">
+      <!-- Layout Header -->
+      <header class="app-header">
+        <div class="header-content">
+          <div class="brand">
+            <img src="/assets/logo.png" alt="CBE" style="height: 32px; width: 32px;">
+            <span class="cbe-text" style="color: var(--cbe-purple);">CBE</span>
+          </div>
+          <button id="notification-btn" class="icon-btn">
+            <i data-lucide="bell"></i>
+            <span class="badge"></span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Content Area (SPA Target) -->
+      <main id="view-container">
+        <!-- Views will be injected here -->
+      </main>
+
+      <!-- Sub-view Modals / Overlays (For Send/Pay flows) -->
+      <div id="modal-container" class="modal-overlay hidden"></div>
+
+      <!-- Bottom Navigation Bar -->
+      <nav class="bottom-nav">
+        <a href="#home" class="nav-item active" data-view="home">
+          <i data-lucide="home"></i>
+          <span>Home</span>
+        </a>
+        <a href="#history" class="nav-item" data-view="history">
+          <i data-lucide="history"></i>
+          <span>History</span>
+        </a>
+        <a href="#payments" class="nav-item" data-view="payments">
+          <i data-lucide="wallet"></i>
+          <span>Pay</span>
+        </a>
+        <a href="#profile" class="nav-item" data-view="profile">
+          <i data-lucide="user"></i>
+          <span>Profile</span>
+        </a>
+      </nav>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
